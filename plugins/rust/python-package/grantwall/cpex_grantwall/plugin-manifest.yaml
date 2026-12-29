@@ -1,0 +1,18 @@
+description: "Deterministic object-ID provenance and action-tier firewall for MCP tools"
+author: "grantwall Contributors"
+version: "0.1.0"
+kind: "cpex_grantwall.grantwall.GrantwallPlugin"
+available_hooks:
+- "tool_pre_invoke"
+- "tool_post_invoke"
+default_configs:
+  mode: "enforce"
+  alias_mode: "short"
+  default_scope: "user"
+  grant_ttl_secs: 3600
+  allow_write_from_read: false
+  require_capability_alias: false
+  strict_structured_ids: false
+  untrusted_tools: []
+  trusted_producers: []
+  tools: {}
